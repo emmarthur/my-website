@@ -1,140 +1,12 @@
 import type { Metadata } from 'next'
-import { 
-  Orbitron, 
-  Rajdhani, 
-  Roboto, 
-  Inter, 
-  Open_Sans,
-  Playfair_Display,
-  Montserrat,
-  Raleway,
-  Poppins,
-  Lato,
-  Merriweather,
-  Nunito,
-  Comfortaa,
-  Bebas_Neue
-} from 'next/font/google'
 import '../styles/globals.css'
 
-// Action game style fonts
-// Note: Orbitron and Rajdhani don't support Cyrillic, so we use fallback fonts
-// The font selection system will automatically use Roboto for Cyrillic characters
-const orbitron = Orbitron({ 
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
-  variable: '--font-orbitron',
-  display: 'swap',
-  preload: true,
-  fallback: ['Arial', 'sans-serif'],
-})
-
-const rajdhani = Rajdhani({ 
-  subsets: ['latin', 'latin-ext'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-rajdhani',
-  display: 'swap',
-  preload: true,
-  fallback: ['Arial', 'sans-serif'],
-})
-
-// Universal fonts that support all languages
-const roboto = Roboto({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['400', '500', '700', '900'],
-  variable: '--font-roboto',
-  display: 'swap',
-  preload: false,
-})
-
-const inter = Inter({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-inter',
-  display: 'swap',
-  preload: false,
-})
-
-const openSans = Open_Sans({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-open-sans',
-  display: 'swap',
-  preload: false,
-})
-
-// Fancy fonts
-const playfairDisplay = Playfair_Display({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['400', '500', '600', '700', '800', '900'],
-  variable: '--font-playfair-display',
-  display: 'swap',
-  preload: false,
-})
-
-const montserrat = Montserrat({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['300', '400', '500', '600', '700', '800', '900'],
-  variable: '--font-montserrat',
-  display: 'swap',
-  preload: false,
-})
-
-const raleway = Raleway({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['300', '400', '500', '600', '700', '800', '900'],
-  variable: '--font-raleway',
-  display: 'swap',
-  preload: false,
-})
-
-const poppins = Poppins({ 
-  subsets: ['latin', 'latin-ext'],
-  weight: ['300', '400', '500', '600', '700', '800', '900'],
-  variable: '--font-poppins',
-  display: 'swap',
-  preload: false,
-})
-
-const lato = Lato({ 
-  subsets: ['latin', 'latin-ext'],
-  weight: ['300', '400', '700', '900'],
-  variable: '--font-lato',
-  display: 'swap',
-  preload: false,
-})
-
-const merriweather = Merriweather({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['300', '400', '700', '900'],
-  variable: '--font-merriweather',
-  display: 'swap',
-  preload: false,
-})
-
-const nunito = Nunito({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['300', '400', '500', '600', '700', '800', '900'],
-  variable: '--font-nunito',
-  display: 'swap',
-  preload: false,
-})
-
-const comfortaa = Comfortaa({ 
-  subsets: ['latin', 'cyrillic', 'latin-ext'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-comfortaa',
-  display: 'swap',
-  preload: false,
-})
-
-const bebasNeue = Bebas_Neue({ 
-  subsets: ['latin'],
-  weight: ['400'],
-  variable: '--font-bebas-neue',
-  display: 'swap',
-  preload: false,
-})
+// Loaded in the browser. next/font downloads these during `next build`, and
+// the current Google font URLs crash that step on Vercel.
+const googleFontStylesheets = [
+  'https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Roboto:wght@400;500;700;900&family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Bebas+Neue&display=swap',
+  'https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&family=Lato:wght@300;400;700;900&family=Merriweather:wght@300;400;700;900&family=Nunito:wght@300;400;500;600;700;800;900&family=Comfortaa:wght@300;400;500;600;700&display=swap',
+]
 
 export const metadata: Metadata = {
   title: 'My Personal Website & Digital Diary',
@@ -147,8 +19,6 @@ export const viewport = {
   maximumScale: 5,
 }
 
-// Root layout - provides html/body structure
-// The [locale]/layout.tsx provides i18n context
 export default function RootLayout({
   children,
 }: {
@@ -156,15 +26,16 @@ export default function RootLayout({
 }) {
   return (
     <html suppressHydrationWarning>
-      <body className={`
-        ${rajdhani.variable} ${orbitron.variable} ${roboto.variable} ${inter.variable} ${openSans.variable}
-        ${playfairDisplay.variable} ${montserrat.variable} ${raleway.variable} ${poppins.variable}
-        ${lato.variable} ${merriweather.variable} ${nunito.variable} ${comfortaa.variable} ${bebasNeue.variable}
-        ${roboto.className}
-      `} suppressHydrationWarning>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {googleFontStylesheets.map((href) => (
+          <link key={href} href={href} rel="stylesheet" />
+        ))}
+      </head>
+      <body suppressHydrationWarning>
         {children}
       </body>
     </html>
   )
 }
-

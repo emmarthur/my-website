@@ -12,6 +12,20 @@
   --accent-purple: #9b59b6;
   --accent-teal: #1abc9c;
   --accent-gold: #f39c12;
+  --font-orbitron: 'Orbitron', sans-serif;
+  --font-rajdhani: 'Rajdhani', sans-serif;
+  --font-roboto: 'Roboto', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-open-sans: 'Open Sans', sans-serif;
+  --font-playfair-display: 'Playfair Display', serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-raleway: 'Raleway', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+  --font-lato: 'Lato', sans-serif;
+  --font-merriweather: 'Merriweather', serif;
+  --font-nunito: 'Nunito', sans-serif;
+  --font-comfortaa: 'Comfortaa', sans-serif;
+  --font-bebas-neue: 'Bebas Neue', sans-serif;
   /* Font selection - default to Roboto (universal) */
   --selected-heading-font: var(--font-roboto), 'Roboto', sans-serif;
   --heading-fallback-font: '';
