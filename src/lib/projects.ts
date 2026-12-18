@@ -21,6 +21,25 @@ function localDemoUrl(port: number, envVar?: string): string {
 
 export const showcaseProjects: ShowcaseProject[] = [
   {
+    id: 'staincheck',
+    title: 'StainCheck',
+    description:
+      'I built this with my on-campus job with the PSU Facilities student painters, so the crew can spot wall stains that are hard to see, including painters with limited eyesight. A photo is split into stain type, camera issues, and a wash-with-water or repaint call with the right paint. The phone runs TensorFlow Lite when the job site has no connection, and a weak model stays behind an evaluation gate. Google Play testing is scheduled before a release to all users.',
+    technologies: ['React Native', 'TypeScript', 'Python', 'FastAPI', 'TensorFlow Lite'],
+    status: 'in-progress',
+    category: 'ai',
+    github: 'https://github.com/emmarthur/StainCheck',
+  },
+  {
+    id: 'battlecode-ratatouillians',
+    title: 'Battlecode Ratatouillians',
+    description:
+      'Four of us built a Java bot for Battlecode 2026. The rats collect cheese to keep their kings alive and fight under a per-turn compute limit. I was a developer in sprints 1 to 3: Trello cards on feature branches, the king-defense goal split into 16 test-driven cards, and 42-game postmortems turned into backlog items, with tests above 90% coverage. In sprint 4 I was project manager. Every pull request linked to a Trello card, pull requests went from 5 to 10, line coverage was 97% across 1,150 tests, and I led the demo and retrospective.',
+    technologies: ['Java', 'JUnit', 'Gradle', 'Scrum'],
+    status: 'completed',
+    category: 'other',
+  },
+  {
     id: 'project-management-board',
     title: 'Dynamic Project Management Board',
     description:

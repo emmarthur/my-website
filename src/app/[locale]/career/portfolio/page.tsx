@@ -395,6 +395,51 @@ export default function PortfolioPage() {
                 className="bg-gradient-to-br from-deep-sea-blue-800/60 to-deep-sea-blue-900/60 rounded-lg p-4 sm:p-6 border border-deep-sea-blue-600/30 hover:border-accent-teal/50 transition-all"
               >
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-2 sm:mb-3 gap-2">
+                  <h3 className="text-base sm:text-lg md:text-xl font-bold text-deep-sea-blue-50 font-heading break-words">{tPortfolio('projects.stainCheck.name')}</h3>
+                  <span className="px-2 sm:px-3 py-1 rounded-full text-xs font-medium bg-accent-orange/20 text-accent-orange border border-accent-orange/30 whitespace-nowrap">
+                    {tPortfolio('projects.stainCheck.status')}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-deep-sea-blue-200 leading-relaxed mb-2 sm:mb-3 break-words">{tPortfolio('projects.stainCheck.description')}</p>
+                <div className="flex flex-wrap gap-2 mb-3">
+                  <SkillLogo skill="Python" size={32} />
+                  <SkillLogo skill="JavaScript" size={32} />
+                  <SkillLogo skill="Git" size={32} />
+                </div>
+                <a
+                  href={tPortfolio('projects.stainCheck.github')}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center text-accent-teal hover:text-accent-teal/80 text-sm font-medium transition-colors"
+                >
+                  {tPortfolio('viewOnGitHub')} →
+                </a>
+              </motion.div>
+              <motion.div
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 0.15 }}
+                className="bg-gradient-to-br from-deep-sea-blue-800/60 to-deep-sea-blue-900/60 rounded-lg p-4 sm:p-6 border border-deep-sea-blue-600/30 hover:border-accent-teal/50 transition-all"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-2 sm:mb-3 gap-2">
+                  <h3 className="text-base sm:text-lg md:text-xl font-bold text-deep-sea-blue-50 font-heading break-words">{tPortfolio('projects.battlecode.name')}</h3>
+                  <span className="px-2 sm:px-3 py-1 rounded-full text-xs font-medium bg-accent-teal/20 text-accent-teal border border-accent-teal/30 whitespace-nowrap">
+                    {tPortfolio('projects.battlecode.status')}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-deep-sea-blue-200 leading-relaxed mb-2 sm:mb-3 break-words">{tPortfolio('projects.battlecode.description')}</p>
+                <div className="flex flex-wrap gap-2">
+                  <SkillLogo skill="Java" size={32} />
+                  <SkillLogo skill="Git" size={32} />
+                </div>
+              </motion.div>
+              <motion.div
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 0.2 }}
+                className="bg-gradient-to-br from-deep-sea-blue-800/60 to-deep-sea-blue-900/60 rounded-lg p-4 sm:p-6 border border-deep-sea-blue-600/30 hover:border-accent-teal/50 transition-all"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-2 sm:mb-3 gap-2">
                   <h3 className="text-base sm:text-lg md:text-xl font-bold text-deep-sea-blue-50 font-heading break-words">{tPortfolio('projects.businessImpact.name')}</h3>
                   <span className="px-2 sm:px-3 py-1 rounded-full text-xs font-medium bg-accent-orange/20 text-accent-orange border border-accent-orange/30 whitespace-nowrap">
                     {tPortfolio('projects.businessImpact.status')}
