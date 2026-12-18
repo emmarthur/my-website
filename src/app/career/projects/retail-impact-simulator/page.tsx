@@ -1,5 +1,5 @@
-import { RetailSimulatorPanel } from '@/components/retail-simulator/RetailSimulatorPanel'
+import { redirect } from 'next/navigation'
 
 export default function RetailImpactSimulatorPage() {
-  return <RetailSimulatorPanel />
+  redirect('/en/career/projects/retail-impact-simulator')
 }
